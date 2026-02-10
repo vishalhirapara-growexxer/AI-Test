@@ -1,0 +1,17 @@
+# Cursor Command Rules
+
+## Available Commands
+
+### `/jira-workflow <jira-issue-id>`
+When the user invokes `/jira-workflow` with a Jira issue ID, read and follow the instructions in `jira-workflow.md` file.
+
+The workflow file contains complete step-by-step instructions for:
+- Fetching and parsing Jira issues
+- Creating feature branches
+- Setting up git worktrees
+- Implementing features
+- Running code reviews
+- Creating pull requests
+
+Always reference `jira-workflow.md` when this command is invoked and follow all steps precisely.
+
